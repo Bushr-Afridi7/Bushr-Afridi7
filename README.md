@@ -1,25 +1,27 @@
-﻿<div align="center">
+<div align="center">
 
-<img src="assets/hero.svg" alt="Bushra Afridi â€” software development and machine learning" width="100%"/>
+<img src="assets/victory-hero.gif?v=866eadda1bba" alt="Bushra Afridi — software development and machine learning" width="100%"/>
 
 
-<img src="assets/ninja-way.svg" alt="About Me" width="100%"/>
+<img src="assets/victory-motion.gif?v=8532c0b18c96" alt="Animated Victory portrait" width="170"/>
 
-<br/>
-
-<img src="assets/jutsu-stack.svg" alt="Tools I fight with" width="100%"/>
+<img src="assets/about-motion.gif?v=b1e01f074937" alt="About Me" width="100%"/>
 
 <br/>
 
-<img src="assets/ninja-id.svg" alt="Developer ID and GitHub dashboard" width="100%"/>
+<img src="assets/skills-motion.gif?v=3b8bb87de781" alt="Technology Stack" width="100%"/>
 
-<img src="assets/analytics.svg" alt="Language donut and contribution radar" width="100%"/>
+<br/>
+
+<img src="assets/identity-motion.gif?v=03413ba948b2" alt="Developer ID and GitHub dashboard" width="100%"/>
+
+<img src="assets/analytics-motion.gif?v=c506e6f8a461" alt="Language donut and contribution radar" width="100%"/>
 
 </div>
 
-## ðŸ¥ Featured Projects
+## Featured Projects
 
-| Mission | Focus | Tools |
+| Project | Focus | Tools |
 |---|---|---|
 | [Assignment Approval System](https://github.com/Bushr-Afridi7/Assignment-Approval-System) | Assignment workflow | C#, ASP.NET Core MVC, SQL Server |
 | [Breast Cancer Prediction App](https://github.com/Bushr-Afridi7/breast-cancer-streamlit-app) | Educational ML application | Python, Scikit-learn, Streamlit |
@@ -30,16 +32,16 @@
 
 <div align="center">
 
-[Explore all repositories â†’](https://github.com/Bushr-Afridi7?tab=repositories)
+[Explore all repositories →](https://github.com/Bushr-Afridi7?tab=repositories)
 
 
-### ðŸŒƒ My contribution village
+### Contribution Activity
 
-<img src="assets/contribution-village.svg" alt="GitHub contribution village" width="100%"/>
+<img src="assets/contribution-motion.gif?v=57ba2ad6af35" alt="GitHub contribution village" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/Bushr-Afridi7"><img src="assets/connect.svg" alt="Let's connect" width="100%"/></a>
+<a href="https://github.com/Bushr-Afridi7"><img src="assets/connect-motion.gif?v=727f3ac08938" alt="Let's connect" width="100%"/></a>
 
 <a href="https://github.com/Bushr-Afridi7"><img src="https://img.shields.io/badge/GitHub-ff7a1a?style=for-the-badge&amp;logo=github&amp;logoColor=0b0d13" alt="GitHub"/></a>
 
@@ -52,5 +54,4 @@
 
 </div>
 
-<sub>Layout inspiration: [Megha Mittal](https://github.com/Meghamittal0920). Victory artwork created for this profile; custom vector cards and animations independently authored.</sub>
-
+<sub>Layout inspiration: [Megha Mittal](https://github.com/Meghamittal0920). Victory artwork created for this profile; custom motion graphics independently authored.</sub>

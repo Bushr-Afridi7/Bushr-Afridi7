@@ -16,15 +16,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install motion renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libcairo2
+          python -m pip install Pillow==11.3.0 CairoSVG==2.8.2
       - name: Refresh from GitHub
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build.py --live
+      - name: Render animated live cards
+        run: python scripts/motion.py --live-only
       - name: Commit updated cards
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/*.svg
+          git add assets/*.svg assets/*.gif README.md
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh developer dashboard'
             git push

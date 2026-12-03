@@ -1,12 +1,7 @@
-# Version 2 — Victory Edition
+# Victory Motion Edition (v4)
 
-Extract the ZIP, then copy the contents of Bushra-profile-v2 into your existing local Bushra-profile repository. Replace matching files. Keep your existing .git directory. Do not initialize Git again.
+Copy this update into the existing Git repository, preserving .git. The README uses eight real looping GIFs. The portrait is animated using camera motion, particles and lighting; its original pose is preserved. The developer ID swings. Original third-party character GIFs are not included.
 
-```powershell
-git pull --rebase origin main
-git add .
-git commit -m "Upgrade profile to Victory Edition v2"
-git push origin main
-```
+The three data GIFs initially show an unavailable-data state. Run **Refresh developer dashboard** in Actions to populate them with actual GitHub data. The workflow regenerates the GIFs and updates README image version hashes. Data API failures fail the job instead of committing blank charts. The previous commit remains available.
 
-Run the dashboard workflow from GitHub Actions to fetch live public statistics. If GitHub GraphQL rejects the workflow token, the calendar remains unavailable rather than displaying fabricated counts. The static victory hero and portrait are embedded in regenerated SVG cards. The three original Version 1 custom GIFs are unchanged.
+Local regeneration: install Pillow==11.3.0 and CairoSVG==2.8.2 (Cairo system library required). Run `python scripts/build.py --live` with a suitable GitHub token, then `python scripts/motion.py`. Do not commit tokens. Normal setup does not require local Python.
