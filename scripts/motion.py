@@ -57,8 +57,9 @@ def make(name,base,kind='card',svg=None):
 pairs=[('hero','victory-hero.gif','hero'),('ninja-way','about-motion.gif','card'),('jutsu-stack','skills-motion.gif','skills'),('ninja-id','identity-motion.gif','identity'),('analytics','analytics-motion.gif','analytics'),('contribution-village','contribution-motion.gif','contribution'),('connect','connect-motion.gif','card')]
 for src,out,kind in pairs:
     if '--live-only' in sys.argv and src not in ('ninja-id','analytics','contribution-village'):continue
+    if src == 'hero' and (A/out).exists(): continue
     svg=(A/(src+'.svg')).read_text(encoding='utf-8-sig');make(out,raster(svg),kind,svg)
-if '--live-only' not in sys.argv:
+if '--live-only' not in sys.argv and not (A/'victory-motion.gif').exists():
     portrait=ImageOps.fit(Image.open(A/'victory-portrait.jpg').convert('RGB'),(280,350));make('victory-motion.gif',portrait,'portrait')
 # URL changes when content changes, avoiding stale profile image cache.
 p=ROOT/'README.md'; s=p.read_text(encoding='utf-8-sig')

@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="assets/victory-hero.gif?v=866eadda1bba" alt="Bushra Afridi — software development and machine learning" width="100%"/>
+<img src="assets/victory-hero.gif?v=2790ce0f430c" alt="Bushra Afridi — software development and machine learning" width="100%"/>
 
 
-<img src="assets/victory-motion.gif?v=8532c0b18c96" alt="Animated Victory portrait" width="170"/>
+<img src="assets/victory-motion.gif?v=dc4df0ddd642" alt="Animated chibi developer raising a victory sign" width="170"/>
 
 <img src="assets/about-motion.gif?v=b1e01f074937" alt="About Me" width="100%"/>
 
