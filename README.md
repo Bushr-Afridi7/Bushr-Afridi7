@@ -1,10 +1,9 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="assets/hero.svg" alt="Bushra Afridi — software development and machine learning" width="100%"/>
+<img src="assets/hero.svg" alt="Bushra Afridi â€” software development and machine learning" width="100%"/>
 
-<img src="assets/team-dance.gif" alt="Original chibi ninja team animation" width="260"/>
 
-<img src="assets/ninja-way.svg" alt="My Ninja Way" width="100%"/>
+<img src="assets/ninja-way.svg" alt="About Me" width="100%"/>
 
 <br/>
 
@@ -12,13 +11,13 @@
 
 <br/>
 
-<img src="assets/ninja-id.svg" alt="Ninja ID and GitHub dashboard" width="100%"/>
+<img src="assets/ninja-id.svg" alt="Developer ID and GitHub dashboard" width="100%"/>
 
 <img src="assets/analytics.svg" alt="Language donut and contribution radar" width="100%"/>
 
 </div>
 
-## 🍥 S-Rank Missions
+## ðŸ¥ Featured Projects
 
 | Mission | Focus | Tools |
 |---|---|---|
@@ -31,17 +30,16 @@
 
 <div align="center">
 
-[Explore all repositories →](https://github.com/Bushr-Afridi7?tab=repositories)
+[Explore all repositories â†’](https://github.com/Bushr-Afridi7?tab=repositories)
 
-<img src="assets/energy-run.gif" alt="Original running ninja animation" width="150"/>
 
-### 🌃 My contribution village
+### ðŸŒƒ My contribution village
 
 <img src="assets/contribution-village.svg" alt="GitHub contribution village" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/Bushr-Afridi7"><img src="assets/connect.svg" alt="Join the squad" width="100%"/></a>
+<a href="https://github.com/Bushr-Afridi7"><img src="assets/connect.svg" alt="Let's connect" width="100%"/></a>
 
 <a href="https://github.com/Bushr-Afridi7"><img src="https://img.shields.io/badge/GitHub-ff7a1a?style=for-the-badge&amp;logo=github&amp;logoColor=0b0d13" alt="GitHub"/></a>
 
@@ -49,10 +47,10 @@
 
 <br/>
 
-<img src="assets/chibi-walk.gif" alt="Original walking ninja animation" width="90"/>
 
 **Keep coding. Keep growing.**
 
 </div>
 
 <sub>Layout inspiration: [Megha Mittal](https://github.com/Meghamittal0920). Victory artwork created for this profile; custom vector cards and animations independently authored.</sub>
+

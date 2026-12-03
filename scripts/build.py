@@ -13,10 +13,10 @@ def photo(name,x,y,w,h,clip):
  data=base64.b64encode((A/name).read_bytes()).decode('ascii')
  return f'<defs><clipPath id="{clip}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12"/></clipPath></defs><image x="{x}" y="{y}" width="{w}" height="{h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#{clip})" xlink:href="data:image/jpeg;base64,{data}"/><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="none" stroke="#f4779a" stroke-width="1.5"/>'
 save('hero',300,photo('victory-banner.jpg',1,1,898,298,'heroImage')+'<rect x="2" y="2" width="896" height="296" rx="13" fill="none" stroke="#ff8c91" stroke-width="2"><animate attributeName="stroke-opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></rect>')
-save('ninja-way',260,header('01 / ABOUT ME','My Ninja Way')+photo('victory-portrait.jpg',32,83,174,155,'aboutPhoto')+rect(232,84,635,153)+''.join(t(254,112+i*36,s,18,'#dce5ff') for i,s in enumerate(['◈  Building practical software and web applications','◈  Exploring machine learning with Python','◈  Working with C# and ASP.NET Core MVC','◈  Learning through real projects and experimentation'])))
+save('ninja-way',260,header('01 / ABOUT ME','About Me')+photo('victory-portrait.jpg',32,83,174,155,'aboutPhoto')+rect(232,84,635,153)+''.join(t(254,112+i*36,s,18,'#dce5ff') for i,s in enumerate(['◈  Building practical software and web applications','◈  Exploring machine learning with Python','◈  Working with C# and ASP.NET Core MVC','◈  Learning through real projects and experimentation'])))
 tech=['Python','C#','ASP.NET Core','SQL Server','TypeScript','HTML','CSS','Scikit-learn','Streamlit','Git','GitHub','VS Code']
-save('jutsu-stack',270,header('02 / JUTSU ARSENAL','Tools I fight with')+photo('victory-portrait.jpg',32,83,174,162,'stackPhoto')+''.join(rect(235+(i%3)*210,87+(i//3)*40,195,33,'#291b36',C[i%6],7)+t(247+(i%3)*210,109+(i//3)*40,'◆  '+s,15,C[i%6],600) for i,s in enumerate(tech)))
-save('connect',155,header('05 / JOIN THE SQUAD','Let’s connect')+t(34,106,'Open to learning, collaboration and meaningful projects.',18,'#b4c2e0')+t(34,133,'github.com/Bushr-Afridi7',17,'#ff8479',600)+photo('victory-portrait.jpg',745,15,120,125,'contactPhoto'))
+save('jutsu-stack',270,header('02 / Technology Stack','Technical Skills')+photo('victory-portrait.jpg',32,83,174,162,'stackPhoto')+''.join(rect(235+(i%3)*210,87+(i//3)*40,195,33,'#291b36',C[i%6],7)+t(247+(i%3)*210,109+(i//3)*40,'◆  '+s,15,C[i%6],600) for i,s in enumerate(tech)))
+save('connect',155,header('05 / Professional Network','Let’s connect')+t(34,106,'Open to learning, collaboration and meaningful projects.',18,'#b4c2e0')+t(34,133,'github.com/Bushr-Afridi7',17,'#ff8479',600)+photo('victory-portrait.jpg',745,15,120,125,'contactPhoto'))
 def request(url, data=None):
  headers={'Accept':'application/vnd.github+json','User-Agent':'Bushra-profile-builder'}; token=os.getenv('GITHUB_TOKEN');
  if token:headers['Authorization']='Bearer '+token
@@ -38,7 +38,7 @@ if '--live' in __import__('sys').argv:
   res=request('https://api.github.com/graphql',{'query':q,'variables':{'login':USER}}); days=[d for w in res['data']['user']['contributionsCollection']['contributionCalendar']['weeks'] for d in w['contributionDays']]
  except Exception as e:print('Calendar unavailable:',e)
 metrics=[('Repositories',len(repos) if repos is not None else '—'),('Stars',sum(r['stargazers_count'] for r in repos) if repos is not None else '—'),('Followers',followers if followers is not None else '—'),('Contributions',sum(d['contributionCount'] for d in days) if days else '—')]
-b=header('03 / NINJA REGISTRATION','Stats from the field')+rect(30,93,226,270,'#22182e','#a64d68')+'<path d="M120 76L140 120 160 76" stroke="#f44e68" stroke-width="9" fill="none"/>'+photo('victory-portrait.jpg',56,125,174,169,'idPhoto')+t(58,310,'BUSHRA AFRIDI',20,'#ff8d89',700)+t(58,334,'Developer • AI / ML',15,'#c1ccea')
+b=header('03 / Developer Identity','GitHub Statistics')+rect(30,93,226,270,'#22182e','#a64d68')+'<path d="M120 76L140 120 160 76" stroke="#f44e68" stroke-width="9" fill="none"/>'+photo('victory-portrait.jpg',56,125,174,169,'idPhoto')+t(58,310,'BUSHRA AFRIDI',20,'#ff8d89',700)+t(58,334,'Developer • AI / ML',15,'#c1ccea')
 for i,(k,v) in enumerate(metrics):
  x=276+(i%2)*296;y=92+(i//2)*74;b+=rect(x,y,280,64)+t(x+13,y+23,k,15,'#aebfdf')+t(x+13,y+51,v,26,C[i],700)
 b+=t(278,264,'Language breakdown',17,'#e5ebff',700)
