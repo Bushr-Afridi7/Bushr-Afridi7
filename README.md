@@ -20,12 +20,12 @@
 
 | Mission | Focus | Tools |
 |---|---|---|
-| Assignment Approval System | Assignment workflow | C#, ASP.NET Core MVC, SQL Server |
-| Breast Cancer Prediction App | Educational ML application | Python, Scikit-learn, Streamlit |
-| Business Nexus | Web application | TypeScript |
-| To-do List | Task management | CSS |
-| Age Calculator | Age calculation | CSS |
-| DHC Task | Web development | HTML |
+| [Assignment Approval System](https://github.com/Bushr-Afridi7/Assignment-Approval-System) | Assignment workflow | C#, ASP.NET Core MVC, SQL Server |
+| [Breast Cancer Prediction App](https://github.com/Bushr-Afridi7/breast-cancer-streamlit-app) | Educational ML application | Python, Scikit-learn, Streamlit |
+| [Business Nexus](https://github.com/Bushr-Afridi7/Bussiness_Nexus) | Web application | TypeScript |
+| [To-do List](https://github.com/Bushr-Afridi7/To-do-List) | Task management | CSS |
+| [Age Calculator](https://github.com/Bushr-Afridi7/Age-Calculator) | Age calculation | CSS |
+| [DHC Task](https://github.com/Bushr-Afridi7/DHC_TASK) | Web development | HTML |
 
 <div align="center">
 
@@ -51,4 +51,4 @@
 
 </div>
 
-<sub>Layout inspiration: [Megha Mittal](https://github.com/Meghamittal0920). Custom vector artwork and animations independently authored for this profile.</sub>
+<sub>Layout inspiration: [Megha Mittal](https://github.com/Meghamittal0920). Victory artwork created for this profile; custom vector cards and animations independently authored.</sub>
