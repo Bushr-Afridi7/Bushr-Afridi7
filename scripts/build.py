@@ -54,3 +54,27 @@ if days:
  b+=t(32,330,'Actual GitHub contribution calendar • last 12 months',15,'#aebfdf')
 else:b+=t(32,150,'Contribution calendar pending first successful GitHub Actions run.',19,'#b3c5e6')+t(32,185,'No illustrative contribution counts are shown.',16,'#a3b2d4')
 save('contribution-village',355,b)
+# Separate language donut and activity radar (measured counts, not proficiency).
+b=header('03B / MISSION ANALYTICS','Languages & activity')
+b+=rect(30,85,410,235)+rect(460,85,410,235)
+b+=t(50,112,'Repository language mix',18,'#ffad94',700)+t(480,112,'Contribution rhythm',18,'#ffad94',700)
+if langs:
+ total=sum(langs.values()); offset=0; circumference=2*math.pi*65
+ b+='<circle cx="135" cy="210" r="65" fill="none" stroke="#30233d" stroke-width="22"/>'
+ items=sorted(langs.items(),key=lambda kv:-kv[1]); items=items[:5]+([('Other',sum(v for _,v in items[5:]))] if len(items)>5 else [])
+ for i,(k,v) in enumerate(items):
+  length=circumference*v/total
+  b+=f'<circle cx="135" cy="210" r="65" fill="none" stroke="{C[i]}" stroke-width="22" stroke-dasharray="{length} {circumference-length}" stroke-dashoffset="{-offset}" transform="rotate(-90 135 210)"/>'
+  offset+=length; b+=t(225,150+25*i,f'{k}: {100*v/total:.1f}%',14,C[i])
+else:b+=t(50,190,'Language data pending',16)
+if days:
+ counts=[0]*7
+ for d in days:counts[datetime.date.fromisoformat(d['date']).weekday()]+=d['contributionCount']
+ cx,cy,R=665,214,75
+ def pt(i,r):return f'{cx+math.sin(i*2*math.pi/7)*r:.1f},{cy-math.cos(i*2*math.pi/7)*r:.1f}'
+ for frac in (.33,.66,1):b+=f'<polygon points="{" ".join(pt(i,R*frac) for i in range(7))}" fill="none" stroke="#67435e"/>'
+ for i,k in enumerate(['Mon','Tue','Wed','Thu','Fri','Sat','Sun']):
+  x,y=map(float,pt(i,95).split(','));b+=f'<line x1="{cx}" y1="{cy}" x2="{pt(i,R).split(",")[0]}" y2="{pt(i,R).split(",")[1]}" stroke="#67435e"/>'+t(x-13,y,k,12)
+ b+=f'<polygon points="{" ".join(pt(i,R*v/max(1,max(counts))) for i,v in enumerate(counts))}" fill="#ef476f" fill-opacity=".28" stroke="#ff876e" stroke-width="2"/>'
+else:b+=t(480,190,'Contribution data pending',16)
+save('analytics',340,b)

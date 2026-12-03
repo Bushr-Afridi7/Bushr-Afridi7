@@ -14,6 +14,8 @@
 
 <img src="assets/ninja-id.svg" alt="Ninja ID and GitHub dashboard" width="100%"/>
 
+<img src="assets/analytics.svg" alt="Language donut and contribution radar" width="100%"/>
+
 </div>
 
 ## 🍥 S-Rank Missions
@@ -33,13 +35,15 @@
 
 <img src="assets/energy-run.gif" alt="Original running ninja animation" width="150"/>
 
-### My contribution village
+### 🌃 My contribution village
 
 <img src="assets/contribution-village.svg" alt="GitHub contribution village" width="100%"/>
 
 <br/>
 
 <a href="https://github.com/Bushr-Afridi7"><img src="assets/connect.svg" alt="Join the squad" width="100%"/></a>
+
+<a href="https://github.com/Bushr-Afridi7"><img src="https://img.shields.io/badge/GitHub-ff7a1a?style=for-the-badge&amp;logo=github&amp;logoColor=0b0d13" alt="GitHub"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=Bushr-Afridi7&amp;color=ff7958&amp;style=for-the-badge&amp;label=VISITORS" alt="Visitor counter"/>
 
