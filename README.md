@@ -13,9 +13,9 @@
 
 <br/>
 
-<img src="assets/identity-motion.gif?v=03413ba948b2" alt="Developer ID and GitHub dashboard" width="100%"/>
+<img src="assets/identity-motion.gif?v=a7c3ec32f1b3" alt="Developer ID and GitHub dashboard" width="100%"/>
 
-<img src="assets/analytics-motion.gif?v=c506e6f8a461" alt="Language donut and contribution radar" width="100%"/>
+<img src="assets/analytics-motion.gif?v=2d5f25c7f60c" alt="Language donut and contribution radar" width="100%"/>
 
 </div>
 
@@ -37,7 +37,7 @@
 
 ### Contribution Activity
 
-<img src="assets/contribution-motion.gif?v=57ba2ad6af35" alt="GitHub contribution village" width="100%"/>
+<img src="assets/contribution-motion.gif?v=7898e1848aa3" alt="GitHub contribution village" width="100%"/>
 
 <br/>
 
