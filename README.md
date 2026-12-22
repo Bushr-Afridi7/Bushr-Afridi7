@@ -37,7 +37,7 @@
 
 ### Contribution Activity
 
-<img src="assets/contribution-motion.gif?v=3d7b7bdafbe3" alt="GitHub contribution village" width="100%"/>
+<img src="assets/contribution-motion.gif?v=25af931d975a" alt="GitHub contribution village" width="100%"/>
 
 <br/>
 
